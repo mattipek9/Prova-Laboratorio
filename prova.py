@@ -4,3 +4,4 @@ d = 4
 
 print("Ciao come stai, tutto bene?")
 
+ris = b + c
